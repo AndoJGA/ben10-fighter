@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cfm6a3jfm0ldh"]
+
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="1_kqs1s"]
+[ext_resource type="PackedScene" uid="uid://33gxs1dcag7y" path="res://scenes/heat_blast.tscn" id="2_32lhk"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Icon" type="Sprite2D" parent="."]
+position = Vector2(577.49994, 589)
+scale = Vector2(9.0390625, 1)
+texture = ExtResource("1_kqs1s")
+
+[node name="HeatBlast" parent="." instance=ExtResource("2_32lhk")]
+position = Vector2(158, 417)

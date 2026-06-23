@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://33gxs1dcag7y"]
+
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="1_mghhj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dd2e6"]
+
+[node name="HeatBlast" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.15625, 0.15625)
+texture = ExtResource("1_mghhj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_dd2e6")
